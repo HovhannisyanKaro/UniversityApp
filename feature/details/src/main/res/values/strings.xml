@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="details_title">University details</string>
+    <string name="label_country">Country</string>
+    <string name="label_state">State / Province</string>
+    <string name="label_websites">Websites</string>
+    <string name="label_domains">Domains</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="country_with_code">%1$s (%2$s)</string>
+    <string name="value_not_available">—</string>
+</resources>
